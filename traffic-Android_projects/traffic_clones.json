@@ -8253,14 +8253,14 @@
       "uniques": 8
     },
     {
-      "timestamp": "2026-11-10T00:00:00Z",
-      "count": 5,
-      "uniques": 4
-    },
-    {
       "timestamp": "2026-11-11T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-11-10T00:00:00Z",
+      "count": 5,
+      "uniques": 4
     },
     {
       "timestamp": "2026-11-12T00:00:00Z",
