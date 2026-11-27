@@ -12,6 +12,12 @@
     "uniques": 2
   },
   {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Sec_app_layouts",
+    "title": "/tree/main/Sec_app_layouts",
+    "count": 2,
+    "uniques": 1
+  },
+  {
     "path": "/Valyaevgeorgiy/Android_projects/blob/main/Methodics_reports/Сем_по_мобилке__beginning_.pdf",
     "title": "/blob/main/Methodics_reports/Сем_по_мобилке__beginning_.pdf",
     "count": 1,
@@ -24,14 +30,32 @@
     "uniques": 1
   },
   {
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Sec_app_layouts/README.md",
+    "title": "/blob/main/Sec_app_layouts/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main",
     "title": "/tree/main",
     "count": 1,
     "uniques": 1
   },
   {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Context_menu",
+    "title": "/tree/main/Context_menu",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Music_player_many_songs",
     "title": "/tree/main/Music_player_many_songs",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Sec_app_layouts/app",
+    "title": "/tree/main/Sec_app_layouts/app",
     "count": 1,
     "uniques": 1
   }
