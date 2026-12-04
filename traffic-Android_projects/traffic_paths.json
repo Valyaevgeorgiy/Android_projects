@@ -2,8 +2,14 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects",
     "title": "Overview",
-    "count": 6,
-    "uniques": 6
+    "count": 7,
+    "uniques": 7
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
+    "title": "/blob/main/My_first_application/README.md",
+    "count": 3,
+    "uniques": 2
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Sec_app_layouts",
@@ -14,6 +20,12 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main",
     "title": "/tree/main",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/My_first_application",
+    "title": "/tree/main/My_first_application",
     "count": 2,
     "uniques": 2
   },
@@ -36,26 +48,14 @@
     "uniques": 1
   },
   {
+    "path": "/Valyaevgeorgiy/Android_projects/blame/main/My_first_application/README.md",
+    "title": "/blame/main/My_first_application/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Valyaevgeorgiy/Android_projects/blob/main/Guess_number/README.md",
     "title": "/blob/main/Guess_number/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
-    "title": "/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
-    "title": "/blob/main/My_first_application/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Sec_app_layouts/README.md",
-    "title": "/blob/main/Sec_app_layouts/README.md",
     "count": 1,
     "uniques": 1
   }
