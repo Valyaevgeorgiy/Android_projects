@@ -2,14 +2,8 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects",
     "title": "Overview",
-    "count": 7,
-    "uniques": 7
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
-    "title": "/blob/main/My_first_application/README.md",
-    "count": 3,
-    "uniques": 2
+    "count": 6,
+    "uniques": 6
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Sec_app_layouts",
@@ -24,10 +18,16 @@
     "uniques": 2
   },
   {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/My_first_application",
-    "title": "/tree/main/My_first_application",
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
+    "title": "/blob/main/My_first_application/README.md",
     "count": 2,
-    "uniques": 2
+    "uniques": 1
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Clicker",
+    "title": "/tree/main/Clicker",
+    "count": 2,
+    "uniques": 1
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Guess_number/app",
