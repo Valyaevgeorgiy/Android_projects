@@ -2,14 +2,8 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects",
     "title": "Overview",
-    "count": 6,
-    "uniques": 6
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Sec_app_layouts",
-    "title": "/tree/main/Sec_app_layouts",
-    "count": 3,
-    "uniques": 2
+    "count": 5,
+    "uniques": 5
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main",
@@ -56,6 +50,12 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects/blob/main/Guess_number/README.md",
     "title": "/blob/main/Guess_number/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
+    "title": "/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
     "count": 1,
     "uniques": 1
   }
