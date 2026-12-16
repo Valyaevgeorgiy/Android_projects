@@ -6,12 +6,6 @@
     "uniques": 4
   },
   {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main",
-    "title": "/tree/main",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
     "title": "/blob/main/My_first_application/README.md",
     "count": 2,
@@ -24,38 +18,32 @@
     "uniques": 1
   },
   {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Guess_number/app",
-    "title": "/tree/main/Guess_number/app",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Guess_number/app/src",
-    "title": "/tree/main/Guess_number/app/src",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/Guess_number/app/src/main",
-    "title": "/tree/main/Guess_number/app/src/main",
-    "count": 2,
-    "uniques": 1
-  },
-  {
     "path": "/Valyaevgeorgiy/Android_projects/blame/main/My_first_application/README.md",
     "title": "/blame/main/My_first_application/README.md",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Guess_number/README.md",
-    "title": "/blob/main/Guess_number/README.md",
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/View_activity/README.md",
+    "title": "/blob/main/View_activity/README.md",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
-    "title": "/blob/main/Health_test/app/src/main/java/com/example/health_test/MainActivity.java",
+    "path": "/Valyaevgeorgiy/Android_projects/blob/main/View_activity/build.gradle",
+    "title": "/blob/main/View_activity/build.gradle",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects/tree/main/My_first_application",
+    "title": "/tree/main/My_first_application",
     "count": 1,
     "uniques": 1
   }
