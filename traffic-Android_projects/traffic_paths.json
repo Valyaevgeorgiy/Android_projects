@@ -2,25 +2,13 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects",
     "title": "Overview",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blob/main/My_first_application/README.md",
-    "title": "/blob/main/My_first_application/README.md",
     "count": 2,
-    "uniques": 1
+    "uniques": 2
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Clicker",
     "title": "/tree/main/Clicker",
     "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/blame/main/My_first_application/README.md",
-    "title": "/blame/main/My_first_application/README.md",
-    "count": 1,
     "uniques": 1
   },
   {
@@ -44,12 +32,6 @@
   {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main",
     "title": "/tree/main",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Valyaevgeorgiy/Android_projects/tree/main/My_first_application",
-    "title": "/tree/main/My_first_application",
     "count": 1,
     "uniques": 1
   }
