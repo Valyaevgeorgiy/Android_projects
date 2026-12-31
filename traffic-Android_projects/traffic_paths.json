@@ -1,11 +1,5 @@
 [
   {
-    "path": "/Valyaevgeorgiy/Android_projects",
-    "title": "Overview",
-    "count": 4,
-    "uniques": 4
-  },
-  {
     "path": "/Valyaevgeorgiy/Android_projects/tree/main/Clicker",
     "title": "/tree/main/Clicker",
     "count": 4,
@@ -16,6 +10,12 @@
     "title": "/tree/main/Methodics_reports",
     "count": 4,
     "uniques": 2
+  },
+  {
+    "path": "/Valyaevgeorgiy/Android_projects",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/Valyaevgeorgiy/Android_projects/blob/main/Clicker/README.md",
